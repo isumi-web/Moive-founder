@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Finder</title>
+    <link rel="stylesheet" href="moive.css">
+</head>
+
+<body>
+    <div id="search-container">
+        <form onsubmit="search(event)">
+            <label for="movie-name">Movie Name:</label>
+            <input type="text" id="movie-name" name="movie-name" placeholder="Enter a movie..." required>
+            <button id="searchbutton" type="submit">Search</button>
+        </form>
+    </div>
+
+    <div class="content" id="content"></div>
+
+    <div class="footer">
+        <p>Movie Finder</p>
+        <img src="html-5728485-4781249.png" alt="HTML Logo">
+        <img src="CSS3_Logo.png" alt="CSS Logo">
+        <img src="OIP.jpeg" alt="JavaScript Logo">
+    </div>
+
+    <script src="moive.js"></script>
+</body>
+
+</html>
